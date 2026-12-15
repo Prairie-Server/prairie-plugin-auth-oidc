@@ -3,8 +3,8 @@ module github.com/prairie-server/prairie-plugin-auth-oidc
 go 1.27.5
 
 require (
-	github.com/prairie-server/prairie-plugin-sdk v0.12.1-0.20261012164003-eb8175742938
 	github.com/go-jose/go-jose/v4 v4.1.9
+	github.com/prairie-server/prairie-plugin-sdk v0.12.1-0.20261012164003-eb8175742938
 	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 )
